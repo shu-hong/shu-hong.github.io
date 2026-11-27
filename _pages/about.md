@@ -41,7 +41,7 @@ My work builds *trustworthy and efficient AI/ML* whose security and privacy guar
 
 - *Oct. 2026* Our work "[Joint Offloading and Layer Splitting for Resource-Limited Split Federated Learning]({{ '/files/Paper/TMC_2026_MESFL.pdf' | relative_url }})" was accepted by IEEE TMC.
 - *Aug. 2026* Our work "[Model-based Zero-Shot Conflict Detection Framework via Gradients in O-RAN](https://arxiv.org/pdf/2604.19610)" was accepted at ACM MobiHoc 2026.
-- *May 2026* Our work "[AnalogFed: Privacy-Preserving Discovery of Analog Circuits at Scale with Federated Generative AI](https://arxiv.org/pdf/2507.15104)" was accepted at IEEE LAD 2026.
+- *May 2026* Our work "[AnalogFed: Privacy-Preserving Discovery of Analog Circuits at Scale with Federated Generative AI](https://arxiv.org/pdf/2507.15104)" was accepted at IEEE ICLAD 2026.
 - *Apr. 2026* Our work "[Recovering Reward Functions from Distributed Expert Demonstrations via Bi-level Maximum-likelihood Optimization]({{ '/files/Paper/TNNLS_2026_Federated_Inverse_Reinforcement_Learning.pdf' | relative_url }})" was accepted by IEEE TNNLS.
 - *Jan. 2026* Our work "[Workflow Search Reinforcement Learning over Structured Decompositions]({{ '/files/Paper/L4DC_2026_Workflow_Search_RL.pdf' | relative_url }})" was accepted at L4DC 2026.
 - *Oct. 2025* Our work "[Time-Aware LSTM for Gaze Prediction in Mixed Reality Under Latency Perturbations]({{ '/files/Paper/MRSecurity_2025_Gaze_Model.pdf' | relative_url }})" received the Best Poster/Demo Award at the ACM MobiHoc XR Security Workshop.

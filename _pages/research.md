@@ -8,9 +8,9 @@ collection: research
 My main research interest lies in trustworthy AI systems. My goal is to make security and privacy guarantees hold in deployment, where AI depends on independent data contributors, interacting components, and human operators. I develop privacy mechanisms for uncertain participation, methods for reasoning about component operating conditions and interaction risks, and certified references for monitoring human perception.
 
 <figure class="research-figure">
-<a href="{{ '/images/research-map.svg' | relative_url }}" target="_blank" rel="noopener" title="Open full-size figure in a new tab"><img src="{{ '/images/research-map.svg' | relative_url }}" alt="Trustworthy AI in deployment: three nested scopes. 1, privacy for collaborative learning; 2, assurance for interacting AI components; 3, human cognitive security." width="1063" height="491"></a>
+<a href="{{ '/images/research-map.svg' | relative_url }}?v=2" target="_blank" rel="noopener" title="Open full-size figure in a new tab"><img src="{{ '/images/research-map.svg' | relative_url }}?v=2" alt="Three connected directions toward trustworthy AI systems in deployment: 1, data privacy; 2, component assurance; 3, human oversight. For each, the figure shows the system context, the challenges, my work, and future directions." width="1063" height="411"></a>
 <p class="research-figure__hint">Tap the figure to open it at full size.</p>
-<figcaption><strong>Trustworthy AI in deployment.</strong> Security and privacy sustained across three nested scopes: private information exchange in collaborative learning, dependable joint computation among components, and the perception on which human oversight depends.</figcaption>
+<figcaption><strong>Three connected directions toward trustworthy AI systems in deployment.</strong></figcaption>
 </figure>
 
 # Publications
@@ -36,7 +36,7 @@ My main research interest lies in trustworthy AI systems. My goal is to make sec
 ## Conference Proceedings
 
 - Zeyu Fang, **Shu Hong**, Huu Trung Thieu, Nakjung Choi, Tian Lan, “Model-based Zero-Shot Conflict Detection Framework via Gradients in O-RAN,” in *Proc. ACM International Symposium on Theory, Algorithmic Foundations, and Protocol Design for Mobile Networks and Mobile Computing (MobiHoc)*, 2026. [(Paper)](https://arxiv.org/pdf/2604.19610) [(Link)](https://dl.acm.org/doi/10.1145/3842721.3849647)
-- Qiufeng Li, **Shu Hong**, Tian Lan, Weidong Cao, “AnalogFed: Privacy-Preserving Discovery of Analog Circuits at Scale with Federated Generative AI,” in Proc. *IEEE International Conference on LLM-Aided Design (LAD)*, 2026. [(Paper)](https://arxiv.org/pdf/2507.15104) [(Link)](https://ieeexplore.ieee.org/abstract/document/11768128)
+- Qiufeng Li, **Shu Hong**, Tian Lan, Weidong Cao, “AnalogFed: Privacy-Preserving Discovery of Analog Circuits at Scale with Federated Generative AI,” in Proc. *IEEE International Conference on LLM-Aided Design (ICLAD)*, 2026. [(Paper)](https://arxiv.org/pdf/2507.15104) [(Link)](https://ieeexplore.ieee.org/abstract/document/11768128)
 - Guangyu Jiang, **Shu Hong**, Mahdi Imani, Nathaniel D. Bastian and Tian Lan, "Workflow Search Reinforcement Learning over Structured Decompositions," in *Proc. Annual Learning for Dynamics and Control Conference (L4DC)*, 2026. [(Paper)]({{ '/files/Paper/L4DC_2026_Workflow_Search_RL.pdf' | relative_url }}) [(Link)](https://proceedings.mlr.press/v331/jiang26a.html)
 - **Shu Hong**, Xiaojun Lin, Lingjie Duan, “Lightweight Federated Learning with Differential Privacy and Straggler Resilience,” In *Proc. IEEE Conference on Computer Communications (INFOCOM)*, 2025. [(Paper)]({{ '/files/Paper/INFOCOM_2025_LightDP_FL.pdf' | relative_url }}) [(Link)](https://ieeexplore.ieee.org/document/11044562)
 - **Shu Hong**, Lingjie Duan, “Regulating Clients' Noise Adding in Federated Learning without Verification,” In *Proc. IEEE International Conference on Communications (ICC)*, 2023. [(Paper)]({{ '/files/Paper/ICC_2023_NoiseRegulationInFL.pdf' | relative_url }}) [(Link)](https://ieeexplore.ieee.org/document/10279141)
