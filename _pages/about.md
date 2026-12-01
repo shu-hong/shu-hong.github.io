@@ -39,6 +39,7 @@ My work builds *trustworthy and efficient AI/ML* whose security and privacy guar
 
 # News
 
+- *Dec. 2026* Our work "Certified Gaze Monitoring for Cognitive Attacks in Mixed Reality" was conditionally accepted to IEEE VR 2027.
 - *Oct. 2026* Our work "[Joint Offloading and Layer Splitting for Resource-Limited Split Federated Learning]({{ '/files/Paper/TMC_2026_MESFL.pdf' | relative_url }})" was accepted by IEEE TMC.
 - *Aug. 2026* Our work "[Model-based Zero-Shot Conflict Detection Framework via Gradients in O-RAN](https://arxiv.org/pdf/2604.19610)" was accepted at ACM MobiHoc 2026.
 - *May 2026* Our work "[AnalogFed: Privacy-Preserving Discovery of Analog Circuits at Scale with Federated Generative AI](https://arxiv.org/pdf/2507.15104)" was accepted at IEEE ICLAD 2026.

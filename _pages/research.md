@@ -35,6 +35,7 @@ My main research interest lies in trustworthy AI systems. My goal is to make sec
 
 ## Conference Proceedings
 
+- **Shu Hong**, Kaiming Huang, Mingyu Zhu, Zifan Zhou, Bin Li, Rifatul Islam, Mahdi Imani, Gang Tan, and Tian Lan, “Certified Gaze Monitoring for Cognitive Attacks in Mixed Reality,” conditionally accepted to *IEEE Conference on Virtual Reality and 3D User Interfaces (IEEE VR)*, 2027.
 - Zeyu Fang, **Shu Hong**, Huu Trung Thieu, Nakjung Choi, Tian Lan, “Model-based Zero-Shot Conflict Detection Framework via Gradients in O-RAN,” in *Proc. ACM International Symposium on Theory, Algorithmic Foundations, and Protocol Design for Mobile Networks and Mobile Computing (MobiHoc)*, 2026. [(Paper)](https://arxiv.org/pdf/2604.19610) [(Link)](https://dl.acm.org/doi/10.1145/3842721.3849647)
 - Qiufeng Li, **Shu Hong**, Tian Lan, Weidong Cao, “AnalogFed: Privacy-Preserving Discovery of Analog Circuits at Scale with Federated Generative AI,” in Proc. *IEEE International Conference on LLM-Aided Design (ICLAD)*, 2026. [(Paper)](https://arxiv.org/pdf/2507.15104) [(Link)](https://ieeexplore.ieee.org/abstract/document/11768128)
 - Guangyu Jiang, **Shu Hong**, Mahdi Imani, Nathaniel D. Bastian and Tian Lan, "Workflow Search Reinforcement Learning over Structured Decompositions," in *Proc. Annual Learning for Dynamics and Control Conference (L4DC)*, 2026. [(Paper)]({{ '/files/Paper/L4DC_2026_Workflow_Search_RL.pdf' | relative_url }}) [(Link)](https://proceedings.mlr.press/v331/jiang26a.html)
