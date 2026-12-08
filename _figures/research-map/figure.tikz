@@ -1,0 +1,154 @@
+% Figure 1, agreed revision of December 5, 2026.
+% Three connected directions toward trustworthy AI systems in deployment.
+% Rows: system interactions, deployment challenges, contributions, future research.
+% The research vision is expressed in the caption, without a repeated title row.
+% Model / Alerts / Actions links are illustrative, not a mandatory lifecycle.
+% Human oversight has two contributions, aligned with the two Section 3 items.
+% Blue, teal, and purple identify research areas; red marks deployment risks.
+% WEB COPY: sans font, no citations, bullets reflowed. Footprint 180 x 71.2 mm.
+\definecolor{figink}{HTML}{233142}%
+\definecolor{figmuted}{HTML}{6A7686}%
+\definecolor{stA}{HTML}{4A88CF}% data privacy
+\definecolor{stB}{HTML}{2A9D97}% component assurance
+\definecolor{stC}{HTML}{9A6BBF}% human oversight
+\definecolor{risk}{HTML}{DC4B4B}% deployment risks
+\def\figfont{\sffamily}%
+\begin{tikzpicture}[x=1mm,y=-1mm,line cap=round,line join=round,text=figink,
+  head/.style={font=\figfont\bfseries\fontsize{9.3}{11}\selectfont,anchor=west,inner sep=0},
+  badge/.style={circle,inner sep=0,minimum size=4mm,font=\figfont\bfseries\fontsize{8}{8}\selectfont,text=white},
+  rowlab/.style={font=\figfont\bfseries\fontsize{8.3}{10}\selectfont,anchor=west,align=left,inner sep=0},
+  item/.style={font=\figfont\fontsize{7.8}{9.4}\selectfont,anchor=north west,align=left,inner sep=0,text width=45.9mm,execute at begin node={\hyphenpenalty=10000\exhyphenpenalty=10000}},
+  cell/.style={font=\figfont\fontsize{8.2}{9.8}\selectfont,anchor=north west,align=left,inner sep=0,text width=44.6mm,execute at begin node={\hyphenpenalty=10000\exhyphenpenalty=10000}},
+  lab/.style={font=\figfont\fontsize{7.7}{8.8}\selectfont,inner sep=.3mm,align=center},
+  tag/.style={font=\figfont\bfseries\itshape\fontsize{7.7}{8.8}\selectfont,inner sep=.3mm,align=center},
+  panel/.style={line width=.65pt,rounded corners=2.2mm},
+  flow/.style={line width=1.15pt,-{Stealth[length=2.4mm,width=1.8mm]}},
+  link/.style={line width=.8pt,-{Stealth[length=1.8mm,width=1.4mm]}},
+  pill/.style={rounded corners=2.7mm,minimum width=20mm,minimum height=5.4mm,inner sep=0,fill=white,line width=.9pt,font=\figfont\fontsize{7.6}{8.8}\selectfont},
+  pics/db/.style={code={
+    \path[fill=#1!14,draw=#1,line width=.65pt] (-2.4,-1.9) -- (-2.4,1.9) arc[start angle=180,end angle=0,x radius=2.4,y radius=.8] -- (2.4,-1.9) -- cycle;
+    \draw[#1,line width=.45pt] (-2.4,0) arc[start angle=180,end angle=0,x radius=2.4,y radius=.8];
+    \path[fill=#1!34,draw=#1,line width=.65pt] (0,-1.9) ellipse[x radius=2.4,y radius=.8];
+  }}]
+\path[use as bounding box] (0,0) rectangle (180,71.2);
+
+% ---------- Three research areas ----------
+\draw[panel,draw=stA!48,fill=stA!4] (24,.5) rectangle (74.3,70.9);
+\draw[panel,draw=stB!48,fill=stB!4] (76.9,.5) rectangle (127.2,70.9);
+\draw[panel,draw=stC!48,fill=stC!4] (129.8,.5) rectangle (180,70.9);
+\node[badge,fill=stA] at (28.3,4.1) {1};
+\node[head,text=stA!82!black] at (31.1,4.1) {Data privacy};
+\node[badge,fill=stB] at (81.2,4.1) {2};
+\node[head,text=stB!82!black] at (84,4.1) {Component assurance};
+\node[badge,fill=stC] at (134.1,4.1) {3};
+\node[head,text=stC!82!black] at (136.9,4.1) {Human oversight};
+\draw[stA!28,line width=.5pt] (26,35.3)--(72.3,35.3);
+\draw[stB!28,line width=.5pt] (78.9,35.3)--(125.2,35.3);
+\draw[stC!28,line width=.5pt] (131.8,35.3)--(178,35.3);
+
+% ---------- Context 1: data owners around a shared model ----------
+% Each active owner sends a noisy update (wavy link). The fourth owner drops out (faded, dashed).
+\begin{scope}[shift={(32.5,13.6)},rotate=-27.7]
+  \draw[stA!70,line width=.75pt] plot[domain=2.9:10.7,samples=70,smooth] (\x,{.42*sin(360*(\x-2.9)/1.75)});
+\end{scope}
+\begin{scope}[shift={(60,13.6)},rotate=-153.1]
+  \draw[stA!70,line width=.75pt] plot[domain=2.9:11.1,samples=70,smooth] (\x,{.42*sin(360*(\x-2.9)/1.75)});
+\end{scope}
+\begin{scope}[shift={(32.5,26.6)},rotate=23.6]
+  \draw[stA!70,line width=.75pt] plot[domain=2.9:10.1,samples=70,smooth] (\x,{.42*sin(360*(\x-2.9)/1.75)});
+\end{scope}
+\draw[stA!30,line width=.75pt,dash pattern=on 1.2pt off 1.4pt] (57.6,25.6)--(50,22.4);
+\node[tag,text=stA,font=\figfont\itshape\fontsize{7.6}{8.8}\selectfont] at (39.4,14.3) {Noise};
+% Two owners collude.
+\draw[risk,line width=.85pt,dash pattern=on 1.7pt off 1.3pt] (34.6,11.3) to[out=30,in=150] (57.9,11.3);
+\node[tag,text=risk,fill=stA!5] at (46.25,8.3) {Collusion};
+% Owners.
+\pic at (32.5,13.6) {db=stA};
+\pic at (60,13.6) {db=stA};
+\pic at (32.5,26.6) {db=stA};
+\begin{scope}[opacity=.32]\pic at (60,26.6) {db=stA};\end{scope}
+\draw[risk,line width=.75pt] (63.1,22.9)--(64.8,24.6) (64.8,22.9)--(63.1,24.6);
+\node[lab,text=figmuted,font=\figfont\itshape\fontsize{7.6}{8.8}\selectfont] at (32.5,31.6) {Data owners};
+\node[lab,text=risk,font=\figfont\itshape\fontsize{7.6}{8.8}\selectfont] at (60,31.6) {Dropout};
+% Shared model: a small network in a circle.
+\draw[stA,fill=white,line width=1pt] (46,20.7) circle (4.3);
+\foreach \a in {-1.5,1.5}{\foreach \b in {-2.1,0,2.1}{\draw[stA!50,line width=.35pt] (44,20.7+\a)--(46,20.7+\b);}}
+\foreach \b in {-2.1,0,2.1}{\draw[stA!50,line width=.35pt] (46,20.7+\b)--(48.1,20.7);}
+\foreach \a in {-1.5,1.5}{\fill[stA] (44,20.7+\a) circle (.55);}
+\foreach \b in {-2.1,0,2.1}{\fill[stA] (46,20.7+\b) circle (.55);}
+\fill[stA] (48.1,20.7) circle (.55);
+\node[lab,text=stA!82!black,font=\figfont\itshape\fontsize{7.4}{8.6}\selectfont] at (46,27.5) {Shared model};
+
+% The trained model becomes one component of the composed system.
+\draw[flow,stA] (50.6,20.7)--(80,20.7);
+\node[tag,text=stA,anchor=south] at (70.4,20.1) {Model};
+
+% ---------- Context 2: separately built components act on shared resources ----------
+\node[pill,draw=stB,text=stB!75!black] at (90.4,12.2) {Component A};
+\node[pill,draw=stB,text=stB!75!black] at (90.4,20.7) {Component B};
+\node[pill,draw=stB,text=stB!75!black] at (90.4,29.2) {Component C};
+\draw[stB,fill=stB!14,line width=.9pt,rounded corners=1.8mm] (106.2,9.5) rectangle (124.4,31.9);
+\draw[link,stB] (100.8,12.2)--(105.8,12.2);
+\draw[link,stB] (100.8,20.7)--(105.8,20.7);
+\draw[link,stB] (100.8,29.2)--(105.8,29.2);
+\node[lab,text=stB!75!black,font=\figfont\bfseries\fontsize{7.9}{9}\selectfont] at (115.3,13.9) {Shared\\resources};
+\fill[risk] (116.2,17.9)--(113.7,21.8)--(115.3,21.8)--(114.5,25)--(117.3,20.7)--(115.6,20.7)--cycle;
+\node[tag,text=risk] at (115.3,28.2) {Conflicting\\[-.3mm]actions};
+
+% ---------- Context 3: alerts reach the operator through an interface ----------
+\draw[flow,stC] (124.8,20.7)--(140.4,20.7);
+\node[tag,text=stC!78!black,anchor=south] at (132.6,20.1) {Alerts};
+\draw[stC,fill=white,line width=.95pt,rounded corners=.9mm] (141,16.8) rectangle (150.8,24);
+\fill[stC!12,rounded corners=.4mm] (142,17.8) rectangle (149.8,23);
+\fill[stC!80!black] (145.9,18.4)--(144.1,21.9)--(147.7,21.9)--cycle;
+\fill[white] (145.9,19.6) -- (145.6,20.9) -- (146.2,20.9) -- cycle;
+\draw[stC,line width=.95pt] (145.9,24)--(145.9,25.4) (143.7,25.4)--(148.1,25.4);
+\node[lab,text=stC!82!black] at (145.9,27.6) {Interface};
+% What the screen shows reaches the operator degraded.
+\draw[stC,line width=1.15pt] (151.4,20.7)--(155.6,20.7);
+\draw[risk,line width=1.15pt] (155.6,20.7)--(156.4,18.9)--(157.4,22.5)--(158.4,18.9)--(159.2,20.7);
+\draw[flow,stC] (159.2,20.7)--(165.4,20.7);
+\node[tag,text=risk,anchor=south] at (157.4,18) {Perceptual\\[-.3mm]disruption};
+% Operator with a mixed reality headset.
+\draw[stC,fill=stC!22,line width=.95pt] (167.4,27.4) -- (167.4,24.6) .. controls (167.4,21.1) and (169.3,19.1) .. (171.8,19.1) .. controls (174.3,19.1) and (176.2,21.1) .. (176.2,24.6) -- (176.2,27.4);
+\draw[stC,fill=white,line width=.95pt] (171.8,15) circle (2.75);
+\fill[stC!80!black,rounded corners=.75mm] (168.7,13.9) rectangle (174.9,16);
+\fill[white,opacity=.6,rounded corners=.2mm] (169.6,14.45) rectangle (171.4,14.85);
+% Actions return to the system.
+\draw[flow,stC,line width=.9pt,rounded corners=1.4mm] (171.8,27.7)--(171.8,30.4)--(124.8,30.4);
+\node[tag,text=stC!78!black,anchor=south] at (158.5,29.9) {Actions};
+
+% ---------- Row labels in the left gutter ----------
+\node[rowlab] at (0.3,20.7) {System\\interactions};
+\node[rowlab] at (0.3,40.3) {Deployment\\challenges};
+\node[rowlab] at (0.3,53.1) {My work};
+\node[rowlab] at (0.3,65.9) {Future\\directions};
+
+% Row 1: concrete deployment challenges, matching the introduction.
+\node[cell] at (26.9,37.4) {Collusion and dropout\\can compromise privacy};
+\node[cell] at (79.8,37.4) {Individually tested components\\can conflict when combined};
+\node[cell] at (132.7,37.4) {Perceptual disruption can\\impair information acquisition};
+
+% Row 2: existing contributions, retaining all references in their original order.
+\draw[stA,fill=white,line width=.85pt,rounded corners=1.5mm] (25.4,45.3) rectangle (72.9,61);
+\draw[stB,fill=white,line width=.85pt,rounded corners=1.5mm] (78.3,45.3) rectangle (125.8,61);
+\draw[stC,fill=white,line width=.85pt,rounded corners=1.5mm] (131.2,45.3) rectangle (178.6,61);
+% Web: citations removed; each bullet wraps naturally with a hanging indent.
+\foreach \x/\c/\one/\two in {26.7/stA/{Provable and game-theoretic privacy}/{Generative model privacy},
+  79.6/stB/{Conflict reasoning from\\separate records}/{Verified operating regions},
+  132.5/stC/{Behavioral evidence of perceptual disruption}/{Certified monitoring}}{
+  \foreach \y/\t in {48.4/\one,55.2/\two}{
+    \node[item,text width=3mm] at (\x,\y) {\strut\textcolor{\c}{\raisebox{-.05ex}{\scalebox{1.35}{\textbullet}}}};
+    \node[item,text width=42mm] at (\x+3.3,\y) {\strut\t};
+  }
+}
+
+% Row 3: the three Future Directions headings.
+\fill[stA!13,rounded corners=1.8mm] (25.4,62.0) rectangle (72.9,69.7);
+\fill[stB!13,rounded corners=1.8mm] (78.3,62.0) rectangle (125.8,69.7);
+\fill[stC!13,rounded corners=1.8mm] (131.2,62.0) rectangle (178.6,69.7);
+\node[cell,text=stA!85!black,font=\figfont\bfseries\fontsize{8.2}{9.8}\selectfont] at (26.9,63.1) {Auditable privacy across\\AI workflows};
+\node[cell,text=stB!85!black,font=\figfont\bfseries\fontsize{8.2}{9.8}\selectfont] at (79.8,63.1) {Compositional assurance for\\evolving multi-agent systems};
+\node[cell,text=stC!85!black,font=\figfont\bfseries\fontsize{8.2}{9.8}\selectfont] at (132.7,63.1) {Verifiable human oversight of\\autonomous agents};
+
+\end{tikzpicture}%

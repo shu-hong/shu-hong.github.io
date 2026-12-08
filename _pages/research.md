@@ -5,12 +5,16 @@ layout: archive
 author_profile: true
 collection: research
 ---
-My main research interest lies in trustworthy AI systems. My goal is to make security and privacy guarantees hold in deployment, where AI depends on independent data contributors, interacting components, and human operators. I develop privacy mechanisms for uncertain participation, methods for reasoning about component operating conditions and interaction risks, and certified references for monitoring human perception.
+My research lies at the intersection of machine learning, security and privacy, and networked systems. My vision is to enable **trustworthy AI systems in deployment**, supporting collaboration on sensitive data, dependable component integration, and effective human oversight. I pursue this vision by designing protection mechanisms with guarantees under explicit conditions and developing validation methods that assess behavior from available observations. My work spans three connected areas:
+
+1. ***Data privacy:*** Provable privacy and incentive mechanisms for collaborative learning.
+2. ***Component assurance:*** Conflict reasoning and verified operating regions for interacting components.
+3. ***Human oversight:*** Certified monitoring of perceptual disruption in human-AI systems.
 
 <figure class="research-figure">
-<a href="{{ '/images/research-map.svg' | relative_url }}?v=2" target="_blank" rel="noopener" title="Open full-size figure in a new tab"><img src="{{ '/images/research-map.svg' | relative_url }}?v=2" alt="Three connected directions toward trustworthy AI systems in deployment: 1, data privacy; 2, component assurance; 3, human oversight. For each, the figure shows the system context, the challenges, my work, and future directions." width="1063" height="411"></a>
+<a href="{{ '/images/research-map.svg' | relative_url }}?v=3" target="_blank" rel="noopener" title="Open full-size figure in a new tab"><img src="{{ '/images/research-map.svg' | relative_url }}?v=3" alt="Three connected areas toward trustworthy AI systems in deployment: 1, data privacy; 2, component assurance; 3, human oversight. For each, the figure shows the system interactions, the deployment challenges, my work, and future directions." width="1060" height="424"></a>
 <p class="research-figure__hint">Tap the figure to open it at full size.</p>
-<figcaption><strong>Three connected directions toward trustworthy AI systems in deployment.</strong></figcaption>
+<figcaption><strong>Foundations for trustworthy AI systems in deployment.</strong></figcaption>
 </figure>
 
 # Publications

@@ -22,7 +22,9 @@ collection: teaching
 
 ## Teaching Interests
 
-I enjoy teaching courses where networking, security, and machine learning meet, and I like to connect lecture material to the systems students will build and the attacks they will face. My teaching interests lie in a range of courses in these areas, including computer and communication networks, network security, security and privacy, machine learning, trustworthy and privacy-preserving machine learning, probability and statistics, and game theory and optimization for networked systems.
+My teaching interests connect the fundamentals of machine learning, security, and networking to the systems students build and the attacks those systems must withstand.
+
+I am prepared to teach from the undergraduate core to graduate courses in security and privacy (e.g., network security, cryptography, data privacy), networks and systems (e.g., computer and communication networks),  machine learning (e.g., machine learning, reinforcement learning), and foundations (e.g., algorithms, probability and statistics, optimization, game theory, operation management).
 
 ## Resources for Students
 
@@ -36,6 +38,7 @@ Here are a list of articles and talks that I wish I had come across early in my 
 **Reading**
 
 - [How to Read a Paper](https://web.stanford.edu/class/ee384m/Handouts/HowtoReadPaper.pdf), by S. Keshav
+- [How to Read a Paper Using AI](https://svr-sk818-web.cl.cam.ac.uk/keshav/blog/posts/2026-12-04-how-to-read-a-paper-using-ai.html), by S. Keshav
 - [How to Read an Engineering Research Paper](https://cseweb.ucsd.edu/~wgg/CSE210/howtoread.html), by William G. Griswold
 
 **Writing**
