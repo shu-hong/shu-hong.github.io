@@ -26,7 +26,6 @@ My research lies at the intersection of machine learning, security and privacy, 
 ## Preprints
 
 - Yu Li, **Shu Hong**, Tian Lan, “Localizing Credit at the Divergence: Path-Conditioned Self-Distillation for LLM Reasoning,” *arXiv preprint* arXiv:2606.15576, 2026. [(Paper)](https://arxiv.org/pdf/2606.15576)
-- **Shu Hong**, Yongsheng Mei, Mahdi Imani, Tian Lan, “Global Optimization on Graph-Structured Data via Gaussian Processes with Spectral Representations,” *arXiv preprint* arXiv:2511.07734, 2025. [(Paper)](https://arxiv.org/pdf/2511.07734)
 
 ## Journals
 
@@ -38,6 +37,7 @@ My research lies at the intersection of machine learning, security and privacy, 
 
 ## Conference Proceedings
 
+- **Shu Hong**, Yongsheng Mei, Mahdi Imani, Tian Lan, “Global Bayesian Optimization on Partially Observed Graphs,” accepted to *International Conference on Learning Representations (ICLR)*, 2027. [(Paper)](https://arxiv.org/pdf/2511.07734)
 - **Shu Hong**, Kaiming Huang, Mingyu Zhu, Zifan Zhou, Jianan Jiang, Nasim Ahmed, Peng Wu, Bin Li, Rifatul Islam, Mahdi Imani, Gang Tan, and Tian Lan, “Certified Gaze Monitoring for Cognitive Attacks in Mixed Reality,” conditionally accepted to *IEEE Conference on Virtual Reality and 3D User Interfaces (IEEE VR)*, 2027.
 - Zeyu Fang, **Shu Hong**, Huu Trung Thieu, Nakjung Choi, Tian Lan, “Model-based Zero-Shot Conflict Detection Framework via Gradients in O-RAN,” in *Proc. ACM International Symposium on Theory, Algorithmic Foundations, and Protocol Design for Mobile Networks and Mobile Computing (MobiHoc)*, 2026. [(Paper)](https://arxiv.org/pdf/2604.19610) [(Link)](https://dl.acm.org/doi/10.1145/3842721.3849647)
 - Qiufeng Li, **Shu Hong**, Tian Lan, Weidong Cao, “AnalogFed: Privacy-Preserving Discovery of Analog Circuits at Scale with Federated Generative AI,” in Proc. *IEEE International Conference on LLM-Aided Design (ICLAD)*, 2026. [(Paper)](https://arxiv.org/pdf/2507.15104) [(Link)](https://ieeexplore.ieee.org/abstract/document/11768128)

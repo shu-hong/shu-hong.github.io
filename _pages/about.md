@@ -39,6 +39,7 @@ My work builds *trustworthy and efficient AI/ML* whose security and privacy guar
 
 # News
 
+- *Dec. 2026* Our work "[Global Bayesian Optimization on Partially Observed Graphs](https://arxiv.org/pdf/2511.07734)" was accepted at ICLR 2027.
 - *Dec. 2026* Our work "Certified Gaze Monitoring for Cognitive Attacks in Mixed Reality" was conditionally accepted to IEEE VR 2027.
 - *Oct. 2026* Our work "[Joint Offloading and Layer Splitting for Resource-Limited Split Federated Learning]({{ '/files/Paper/TMC_2026_MESFL.pdf' | relative_url }})" was accepted by IEEE TMC.
 - *Aug. 2026* Our work "[Model-based Zero-Shot Conflict Detection Framework via Gradients in O-RAN](https://arxiv.org/pdf/2604.19610)" was accepted at ACM MobiHoc 2026.
@@ -58,15 +59,13 @@ My work builds *trustworthy and efficient AI/ML* whose security and privacy guar
 
 <!-- <div style="font-size:0.95em; line-height:1.5;"> -->
 
+- **Shu Hong**, Yongsheng Mei, Mahdi Imani, Tian Lan. “Global Bayesian Optimization on Partially Observed Graphs.” Accepted to *International Conference on Learning Representations (ICLR)*, 2027. [(Paper)](https://arxiv.org/pdf/2511.07734)
+- **Shu Hong**, Kaiming Huang, Mingyu Zhu, Zifan Zhou, Jianan Jiang, Nasim Ahmed, Peng Wu, Bin Li, Rifatul Islam, Mahdi Imani, Gang Tan, Tian Lan. “Certified Gaze Monitoring for Cognitive Attacks in Mixed Reality.” Conditionally accepted to *IEEE Conference on Virtual Reality and 3D User Interfaces (IEEE VR)*, 2027.
 - **Shu Hong**, Vincent W.S. Wong. “Joint Offloading and Layer Splitting for Resource-Limited Split Federated Learning.” *IEEE Transactions on Mobile Computing*, 2026. [(Paper)]({{ '/files/Paper/TMC_2026_MESFL.pdf' | relative_url }})
-- **Shu Hong**, Yongsheng Mei, Mahdi Imani, Tian Lan, “Global Optimization on Graph-Structured Data via Gaussian
-  Processes with Spectral Representations,” *arXiv preprint* arXiv:2511.07734. [(Paper)](https://arxiv.org/pdf/2511.07734)
+- **Shu Hong**, Xiaojun Lin, Lingjie Duan. “Lightweight Federated Learning with Differential Privacy and Straggler Resilience.” In *Proc. IEEE Conference on Computer Communications (INFOCOM)*, 2025. [(Paper)]({{ '/files/Paper/INFOCOM_2025_LightDP_FL.pdf' | relative_url }})
+- **Shu Hong**, Lingjie Duan, Jianwei Huang. “Protecting Location Privacy by Multi-Query: A Dynamic Bayesian Game Theoretic Approach.” *IEEE Transactions on Information Forensics and Security*, 2022. [(Paper)]({{ '/files/Paper/TIFS_2022_Multiquery.pdf' | relative_url }})
 
 <!-- - Qiufeng Li, **Shu Hong**, Jian Gao, Xuan Zhang, Tian Lan, Weidong Cao. “AnalogFed: Federated Discovery of Analog Circuit Topologies with Generative AI.” *arXiv preprint* arXiv:2507.15104. [PDF](https://arxiv.org/pdf/2507.15104) -->
-
-- **Shu Hong**, Xiaojun Lin, Lingjie Duan. “Lightweight Federated Learning with Differential Privacy and Straggler Resilience.” In *Proc. IEEE Conference on Computer Communications (INFOCOM)*, 2025. [(Paper)]({{ '/files/Paper/INFOCOM_2025_LightDP_FL.pdf' | relative_url }})
-- **Shu Hong**, Lingjie Duan. “Location Privacy Protection Game Against Adversary Through Multi-User Cooperative Obfuscation.” *IEEE Transactions on Mobile Computing*, 2023. [(Paper)]({{ '/files/Paper/TMC_2023_MultiUserPrivacy.pdf' | relative_url }})
-- **Shu Hong**, Lingjie Duan, Jianwei Huang. “Protecting Location Privacy by Multi-Query: A Dynamic Bayesian Game Theoretic Approach.” *IEEE Transactions on Information Forensics and Security*, 2022. [(Paper)]({{ '/files/Paper/TIFS_2022_Multiquery.pdf' | relative_url }})
 
 # Selected Awards
 
